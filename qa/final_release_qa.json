@@ -1,0 +1,89 @@
+{
+  "release": "AI Compute-to-Power Final Capstone v1",
+  "gate_6_status": "PASS WITH CONTROLLED OPEN RISKS",
+  "workstreams": 15,
+  "gates_completed": 6,
+  "registered_sources": 65,
+  "public_companies": 24,
+  "scenarios": 7,
+  "workbook": {
+    "file": "AI_Compute_to_Power_Final_Capstone_Control_v1.xlsx",
+    "sheets": 15,
+    "formulas": 197,
+    "comments": 142,
+    "qa_passed": 25,
+    "qa_total": 25,
+    "formula_errors": 0,
+    "cached_value_errors": 0,
+    "rendered_sheets": 15,
+    "rendered_closeups": 23
+  },
+  "handbook": {
+    "file": "AI_Compute_to_Power_Final_Capstone_Handbook_v1.docx",
+    "pages": 16,
+    "a11y": {
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "render_pass": true
+  },
+  "red_team_report": {
+    "file": "AI_Compute_to_Power_Final_Red_Team_Report_v1.docx",
+    "pages": 8,
+    "a11y": {
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "render_pass": true
+  },
+  "presentation": {
+    "file": "AI_Compute_to_Power_Final_Investment_Committee_v1.pptx",
+    "slides": 18,
+    "slides_with_sources_notes": 18,
+    "all_slides_have_sources_notes": true,
+    "overflow_test": "Test passed. No overflow detected.",
+    "rendered_slides": 18
+  },
+  "stage_archives": [
+    {
+      "file": "AI_Compute_to_Power_Stage1_Package_v1.zip",
+      "bytes": 95880,
+      "integrity": "PASS"
+    },
+    {
+      "file": "AI_Compute_to_Power_Stage2_Package_v1.zip",
+      "bytes": 841350,
+      "integrity": "PASS"
+    },
+    {
+      "file": "AI_Compute_to_Power_Stage3_Package_v1.zip",
+      "bytes": 3857408,
+      "integrity": "PASS"
+    },
+    {
+      "file": "AI_Compute_to_Power_Stage4_Package_v1.zip",
+      "bytes": 1385864,
+      "integrity": "PASS"
+    },
+    {
+      "file": "AI_Compute_to_Power_Stage5_Package_v1.zip",
+      "bytes": 18068234,
+      "integrity": "PASS"
+    }
+  ],
+  "office_archive_integrity": "PASS",
+  "critical_open_controls": [
+    {
+      "id": "R01",
+      "issue": "Lease-economics divergence",
+      "release_control": "One contract-level term sheet in both engines before authorization."
+    },
+    {
+      "id": "R02",
+      "issue": "Zero liquidity headroom",
+      "release_control": "Committed funding and at least $500mm of modeled headroom above the policy cash floor."
+    }
+  ]
+}

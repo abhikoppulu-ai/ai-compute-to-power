@@ -1,0 +1,46 @@
+# This repository publishes a frozen, point-in-time analytical release. Its
+# deliverables are documents, so the verifiable claim is not "the tests pass"
+# but "nothing has moved since the release was signed on 2026-08-12".
+#
+# Two independent controls run on every push:
+#
+#   SHA256SUMS.txt      each of the 162 released files still hashes to its
+#                       recorded digest
+#   FILE_MANIFEST.json  the release set itself is unchanged — no file added,
+#                       removed, or resized
+#
+# A digest list alone cannot detect an added file, which is why both run.
+#
+# README.md is excluded and reported: it was rewritten after the release was
+# signed to present the project as a paper. Every deliverable, chart, register,
+# QA record, and stage archive is verified.
+
+name: Release integrity
+
+on:
+  push:
+  pull_request:
+    branches: [main]
+
+jobs:
+  integrity:
+    name: Verify signed release
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify digests, sizes, and release membership
+        run: python scripts/verify_release_integrity.py
+
+      - name: Cross-check with coreutils sha256sum
+        run: |
+          # An independent implementation of the same check, so the result does
+          # not depend on the verifier script being correct. README.md is
+          # excluded here for the same reason it is excluded above.
+          grep -v '  README.md$' SHA256SUMS.txt > /tmp/release.sums
+          sha256sum -c /tmp/release.sums --quiet
+          echo "coreutils cross-check passed: $(wc -l < /tmp/release.sums) files"

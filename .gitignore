@@ -1,0 +1,25 @@
+# Agent working directory — intermediate text dumps and duplicated stage folders
+# produced while building the release. Not part of the signed release set:
+# it appears zero times in SHA256SUMS.txt and FILE_MANIFEST.json. The Stage 1-5
+# content it duplicates is published in stage_packages/.
+_claude_bundle/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Office lock files and autosave artifacts
+~$*
+.~lock.*#
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Note: charts/, data/, qa/, and stage_packages/ ARE committed on purpose.
+# They are the release evidence, and every one of those files is covered by a
+# SHA-256 digest in SHA256SUMS.txt and verified in CI.

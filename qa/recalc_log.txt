@@ -1,0 +1,177 @@
+{
+  "sheet_count": 15,
+  "sheets": [
+    "00_ReadMe",
+    "01_Executive_Dashboard",
+    "02_Gate_Summary",
+    "03_Workstream_Map",
+    "04_Key_Outputs",
+    "05_Cross_Stage_Tieouts",
+    "06_Red_Team_Issues",
+    "07_Artifact_Index",
+    "08_Skill_Evidence",
+    "09_Interview_Stories",
+    "10_Monitoring_Triggers",
+    "11_Refresh_Runbook",
+    "12_Source_Coverage",
+    "13_QA_Checks",
+    "14_Data_Dictionary"
+  ],
+  "formula_count": 197,
+  "comment_count": 142,
+  "formula_errors": [],
+  "value_errors": [],
+  "qa_rows": [
+    {
+      "id": "Q01",
+      "control": "Six gates are present",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q02",
+      "control": "No gate contains FAIL",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q03",
+      "control": "Fifteen workstreams are present",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q04",
+      "control": "All workstreams pass or monitor",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q05",
+      "control": "Key outputs are populated",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q06",
+      "control": "No exact/absolute tie-out fails",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q07",
+      "control": "Lease primary NPV reconciles",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q08",
+      "control": "Lease independent NPV reconciles",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q09",
+      "control": "FY2027 revenue interface reconciles",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q10",
+      "control": "Critical issues have controls",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q11",
+      "control": "All issues have owners",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q12",
+      "control": "Five stage packages indexed",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q13",
+      "control": "At least 15 competencies evidenced",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q14",
+      "control": "Eight interview stories",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q15",
+      "control": "At least ten monitoring triggers",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q16",
+      "control": "Fifteen refresh steps",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q17",
+      "control": "Sixty-five registered sources",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q18",
+      "control": "No blank source URLs",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q19",
+      "control": "Every source eligible at freeze",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q20",
+      "control": "Data dictionary has at least 25 fields",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q21",
+      "control": "Weighted DCF is within $1 of market",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q22",
+      "control": "Terminal concentration is flagged",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q23",
+      "control": "13-week headroom remains visible",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q24",
+      "control": "Stage formulas exceed 25,000",
+      "result": "PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "Q25",
+      "control": "No final QA formula fails",
+      "result": "PASS",
+      "status": "PASS"
+    }
+  ],
+  "file_bytes": 243613
+}

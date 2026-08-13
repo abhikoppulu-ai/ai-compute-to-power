@@ -1,0 +1,16 @@
+ID,Tie-out,Expected,Actual,Tolerance,Test Type,Release Status,Owner
+T01,Workstream count,15.0,15.0,0.0,Exact,PASS,WS01
+T02,Universe count,24.0,24.0,0.0,Exact,PASS,WS02
+T03,Scenario count,7.0,7.0,0.0,Exact,PASS,WS14
+T04,Stage 4 FY2027 revenue to Stage 5 DCF ($bn),26.26,26.26,0.001,Absolute,PASS,WS11
+T05,Stage 3 primary lease NPV to Stage 4 ($mm),92.13569061371912,92.1356906137,0.01,Absolute,PASS,WS14
+T06,Stage 3 independent Southeast lease NPV to Stage 4 ($mm),-387.1082816321656,-387.1082816322,0.01,Absolute,PASS,WS15
+T07,Stage 5 weighted DCF to control ($/share),107.5406455157176,107.5406455157176,0.01,Absolute,PASS,WS15
+T08,Stage 5 base DCF to control ($/share),108.70405228164017,108.70405228164017,0.01,Absolute,PASS,WS15
+T09,Stage 2 source count to Stage 3 minimum,36.0,50.0,0.0,Minimum,PASS,WS02
+T10,Stage 5 registered sources,65.0,65.0,0.0,Exact,PASS,WS02
+T11,Stage 4 balance-sheet check ($mm),0.0,2.9103830456733704e-11,0.0001,Absolute,PASS,WS12
+T12,Stage 4 minimum monthly cash ($mm),4000.0,4000.0,0.01,Absolute,PASS,WS13
+T13,Stage 4 minimum 13-week headroom ($mm),0.0,0.0,0.01,Absolute,PASS,WS13
+T14,Market price to weighted DCF spread ($/share),107.73,107.5406455157176,1.0,Diagnostic,CONTROLLED,WS14
+T15,Terminal value concentration,1.0,1.0425285904983332,0.0,Diagnostic,CONTROLLED,WS15

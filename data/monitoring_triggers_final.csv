@@ -1,0 +1,15 @@
+Monitor,Definition,Trigger,Interpretation,Action,Owner,Cadence
+CRWV backlog conversion,Quarterly revenue / beginning backlog,Below 5.0% for two quarters,Demand or deployment slippage,Reduce exposure; cut expansion case,WS04,Quarterly
+Active-to-contracted power conversion,Incremental active MW / beginning contracted MW,Below 8% annualized,Interconnection or construction delay,Shift value toward grid/electrical suppliers,WS08/WS10,Monthly
+Capex intensity,Company-defined capex / revenue,Above 250% without contracted revenue coverage,Financing and dilution risk,Require customer prepayments or staged capex,WS11/WS14,Monthly
+Interest coverage,Adjusted EBITDA / net interest,Below 2.0x,Capital structure stress,Freeze uncontracted capacity,WS12/WS13,Monthly
+Accelerator retention economics,Contribution margin after power and support,Negative for two months,Economic obsolescence,Redeploy or retire cohort,WS06,Monthly
+Power price / congestion,Delivered $/MWh versus budget,Above budget by 20%,Regional power scarcity,"Hedge, relocate, or renegotiate tariffs",WS09/WS10,Monthly
+Hyperscaler capex reaction,Market response to capex increases,Negative despite cloud acceleration,ROI skepticism,Favor suppliers with backlog and cash conversion,WS03,Event-driven
+Supplier backlog quality,Backlog conversion and cancellation rate,Cancellations above 5%,Over-ordering or project delays,Lower supplier multiple / score,WS07,Quarterly
+10-year Treasury yield,U.S. 10-year yield,Above 5.25%,Duration and financing pressure,Increase valuation discount and cash reserve,WS03/WS14,Daily / weekly
+CRWV valuation spread,Market price versus probability-weighted DCF,Above +25%,Insufficient margin of safety,No new position / trim,WS14/WS15,Daily
+Lease term-sheet reconciliation,NPV under identical contract terms in both engines,Any sign difference or >$50mm gap,Economic treatment remains unresolved,Do not approve lease; reconcile all cash-flow definitions,WS12/WS15,Contract event
+Energization milestone slippage,Days versus contracted powered-acceptance date,More than 90 days,Hardware and financing may arrive before revenue-capable power,"Delay hardware payment, enforce remedies, reforecast",WS08/WS10,Weekly
+Capex per active MW,Incremental capex / incremental active MW,Above plan by 20%,Construction or hardware cost inflation,"Rebid, resize or pause next tranche",WS11,Monthly
+Terminal-value concentration,PV of terminal value / enterprise value,Above 90%,Valuation depends heavily on distant assumptions,Increase scenario weight to downside; require wider margin of safety,WS14/WS15,Quarterly

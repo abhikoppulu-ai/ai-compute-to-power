@@ -1,0 +1,7 @@
+Gate,Scope,Status,Decision / restriction,Workbook Sheets,Formulas,Comments,QA Checks,Primary Artifact
+Gate 1,Charter and control design,PASS,15 isolated workstreams; 24-company universe; QA designed before modeling,9,12,2,12,Stage 1 charter and register
+Gate 2,Point-in-time data foundation,PASS WITH CONTROLLED EXCEPTIONS,"Detailed Q2 10-Q note schedules for PP&E, debt, leases and RPO require a versioned refresh before the integrated three-statement model lock.",21,303,651,20,Stage 2 data foundation
+Gate 3,Technical engines and capital case,PASS,"Hardware cohorts, workload benchmarks, power, time-to-power and 100-MW capital case",24,19619,1257,37,Stage 3 technical engines
+Gate 4,"FP&A, statements and liquidity",PASS,"12-month budget, 18-month forecast, three statements, 13-week cash and three A-v-B cycles",30,4890,1278,20,Stage 4 integrated FP&A
+Gate 5,Public equity and investment committee,PASS,"CoreWeave DCF, 24-company screen, seven scenarios and IC presentation",20,431,885,15,Stage 5 valuation
+Gate 6,Final synthesis and red-team release,PASS,"Cross-stage reconciliation, final control workbook, handbook, red-team report and complete archive",15,0,0,25,Final capstone

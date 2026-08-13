@@ -1,0 +1,27 @@
+Field,Unit / type,Definition,Source / derivation,Refresh cadence,Owner
+Gate_Status,Text,Release status for a stage gate.,Gate summary,Every gate,WS01
+QA_Checks,Count,Primary formula-based checks completed in the stage workbook.,Stage QA JSON,Every gate,WS15
+Risk_Priority,Score 1–25,Impact score multiplied by likelihood score.,Final red-team register,Every release,WS15
+Active_Power_MW,MW,Commissioned capacity available for customer workloads.,Company disclosures / operating model,Monthly,WS08
+Contracted_Power_MW,MW,Future power under contract; not equivalent to active power.,Company disclosures,Quarterly,WS08/WS10
+Economic_Life,Months / years,Period in which retaining an asset creates more value than replacement.,Stage 3 engine,Quarterly,WS06
+Frontier_Workload_Life,Months,Period hardware remains competitive for highest-value workloads.,Stage 3 engine,At benchmark release,WS05/WS06
+Secondary_Use_Life,Months,Period hardware remains useful for lower-priority workloads.,Stage 3 engine,Quarterly,WS06
+Time_to_Power_Cost,USD mm,"PV of lost contribution, financing carry and interconnection capital from delay.",Stage 3 regional model,At site update,WS10
+Base_NPV,USD mm,NPV under primary base assumptions.,Stage 3 capital case,At contract update,WS14
+Weighted_NPV,USD mm,Probability-weighted NPV across scenarios.,Stage 3 capital case,Quarterly,WS14/WS15
+Revenue_Forecast,USD mm,Driver-based monthly planning revenue.,Stage 4 model,Monthly,WS11
+Company_Defined_Capex,USD mm,Cash and vendor-financed capital investment under project convention.,Stage 4 model,Monthly,WS11/WS12
+Liquidity_Draw,USD mm,External funding required to preserve minimum cash.,Stage 4 13-week model,Weekly,WS13
+Cash_Headroom,USD mm,Ending cash above minimum policy floor.,Stage 4 13-week model,Weekly,WS13
+Forecast_Bias,USD mm,Aggregate actual minus forecast with favorable direction adjustment.,Stage 4 A-v-B,Quarterly,WS11
+DCF_Value_Per_Share,USD/share,Equity value divided by diluted shares.,Stage 5 DCF,Quarterly,WS14
+Probability_Weighted_DCF,USD/share,Sum of scenario values times scenario probabilities.,Stage 5 DCF,Quarterly,WS14/WS15
+Terminal_Value_Concentration,Percent,PV of terminal value divided by enterprise value.,Stage 5 DCF,Quarterly,WS15
+Opportunity_Score,0–100,Operating and value-capture score across AI-to-power drivers.,Stage 5 exposure model,Quarterly,WS03/WS14
+Crowding_Score,0–100,"Beta, valuation and momentum concentration penalty.",Stage 5 factor model,Monthly,WS03
+Risk_Adjusted_Score,0–100,Opportunity score less crowding penalty.,Stage 5 factor model,Monthly,WS03/WS15
+Market_Freeze,Timestamp,Synchronized timestamp for live valuation data.,Stage 5 market control,Every valuation release,WS03
+Operating_Freeze,Timestamp,Latest eligible information timestamp for operating model.,Stage 2–5 controls,Every release,WS01/WS02
+Source_Confidence,High / Medium / Low,Evidence-quality classification.,Source register,Every source update,WS02
+Issue_Status,Text,"Open, controlled, refresh-required or closed.",Red-team register,Weekly,WS15

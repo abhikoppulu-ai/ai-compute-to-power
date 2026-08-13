@@ -1,0 +1,38 @@
+OK 00_ReadMe
+OK 01_Executive_Dashboard
+OK 02_Gate_Summary
+OK 03_Workstream_Map
+OK 04_Key_Outputs
+OK 05_Cross_Stage_Tieouts
+OK 06_Red_Team_Issues
+OK 07_Artifact_Index
+OK 08_Skill_Evidence
+OK 09_Interview_Stories
+OK 10_Monitoring_Triggers
+OK 11_Refresh_Runbook
+OK 12_Source_Coverage
+OK 13_QA_Checks
+OK 14_Data_Dictionary
+OK chunk 00_ReadMe_close
+OK chunk 01_Dashboard_top
+OK chunk 01_Dashboard_charts
+OK chunk 02_Gates_top
+OK chunk 03_Workstreams_left
+OK chunk 03_Workstreams_right
+OK chunk 04_Outputs
+OK chunk 05_Tieouts
+OK chunk 06_Issues_left
+OK chunk 06_Issues_right
+OK chunk 07_Artifacts
+OK chunk 08_Skills
+OK chunk 09_Stories_left
+OK chunk 09_Stories_right
+OK chunk 10_Triggers_left
+OK chunk 10_Triggers_right
+OK chunk 11_Runbook
+OK chunk 12_Sources_1
+OK chunk 12_Sources_2
+OK chunk 12_Sources_3
+OK chunk 12_Sources_4
+OK chunk 13_QA
+OK chunk 14_Dictionary

@@ -1,0 +1,18 @@
+Competency,Evidence,Level,Demonstrated capability
+Budgeting and rolling forecasting,Stage 4 12-month budget and 18-month rolling forecast,Advanced,"Driver-based monthly revenue, power, capex and financing forecast"
+FP&A and management reporting,"Stage 4 management dashboard, action register and memo",Advanced,"Management narrative tied to owners, dates and financial impact"
+Actual-versus-budget variance analysis,Three point-in-time reporting cycles,Advanced,"Capacity, price, utilization, cost, capex and interest bridges"
+Price-volume-mix and COGS analysis,Monthly revenue and cost engines,Advanced,"Capacity, utilization, rate, workload mix, power, PUE and colocation"
+Three-statement financial modeling,"Integrated monthly IS, BS and CF",Advanced,"Balanced statements with PP&E, debt, leases and working capital"
+DCF and comparable-company valuation,Stage 5 CoreWeave DCF and 24-company screen,Advanced,"Base, scenario-weighted, sensitivity and node-specific methods"
+"Capital budgeting, NPV and IRR",Stage 3 100-MW build/lease/extend/hybrid case,Advanced,"NPV, IRR, MIRR, payback, DSCR and breakevens"
+Cash-flow forecasting and liquidity,Stage 4 13-week cash model,Advanced,"Weekly receipts, payments, draws, cash floor and triggers"
+Working-capital and cash conversion,"Stage 4 AR, AP, deferred revenue and deposits",Advanced,Monthly operating and liquidity integration
+Excel modeling and sensitivities,Stage 2–5 controlled workbooks,Advanced,"Formula controls, scenarios, sensitivities, comments and renders"
+Power Query / data-model readiness,Structured CSV/Parquet-ready data packages,Intermediate+,"Star-schema-ready tables, data dictionary and refresh interfaces"
+Power BI DAX and dashboards,Power BI-ready measure and interface design,Intermediate,Native PBIX not generated; data model and KPI definitions supplied
+Account reconciliation and close,Stage 4 close-control matrix,Advanced,"Cash, AR, deferred revenue, PP&E, debt, leases and commitments"
+Semiconductor lifecycle economics,Stage 3 cohort and benchmark engines,Advanced,"Workload-normalized performance, power, economic life and residual value"
+Energy and grid finance,Stage 3 PJM/ERCOT/Southeast models,Advanced,"Delivered power, interconnection timing, PUE and time-to-power value"
+Public-equity research,Stage 5 ecosystem screen and IC deck,Advanced,"Value capture, factor crowding, catalysts, risks and monitoring"
+Model governance and red teaming,All stages plus final red-team report,Advanced,"Point-in-time controls, independent rebuild, tie-outs and issue escalation"

@@ -1,0 +1,16 @@
+Step,Process,Cadence,Owner,Procedure,Acceptance criterion
+1,Freeze dates and versions,Every release,WS01,Record operating and market timestamps; clone prior model.,Freeze log complete and prior version immutable.
+2,Refresh CoreWeave filings,Quarterly,WS02/WS12,"Ingest statements, PP&E, debt, leases, backlog and customer disclosures.",Statements tie and source cards updated.
+3,Refresh operating KPIs,Quarterly / monthly,WS04/WS08,"Update active MW, contracted power, utilization, price and capacity ramp.",Revenue cannot exceed active capacity.
+4,Refresh hardware evidence,At product/benchmark release,WS05,Update system specs and matched-workload benchmark results.,No cross-version benchmark mismatch.
+5,Run economic-life tests,Monthly / quarterly,WS06,"Test contribution, workload eligibility, maintenance, migration and residual value.",Retain/redeploy/retire status documented.
+6,Refresh supply chain,Monthly,WS07,"Update lead times, costs, delivery confidence and vendor payment terms.",No announced supply treated as delivered.
+7,Refresh site and power,Monthly / quarterly,WS08/WS09/WS10,"Update PUE, tariff, queue, milestones, reliability and remedies.",Contracted power separated from active power.
+8,Update budget and rolling forecast,Monthly WD5,WS11,"Roll actuals, archive prior forecast and explain driver changes.",Version history preserved; A-v-B commentary complete.
+9,Complete close and reconciliations,Monthly close +5,WS12,"Reconcile cash, AR, deferred revenue, PP&E, debt, leases and commitments.",All material accounts pass tolerance.
+10,Refresh 13-week cash,Weekly,WS13,"Update receipts, payments, draws, minimum cash and funding dates.",Headroom remains above policy buffer.
+11,Re-run capital cases,Material contract/power event,WS14,Load identical terms into primary and independent engines.,NPV sign and major cash-flow bridges reconciled.
+12,Re-freeze market data,Before live investment decision,WS03,Refresh all 24 companies to one synchronized timestamp.,No stale or mixed-date comparable input.
+13,Re-run DCF and scenario map,Quarterly / material event,WS14,"Update WACC, capex, debt, scenario probabilities and valuation.",Operating forecast remains independent of share price.
+14,Run independent red team,Every gate,WS15,"Formula scan, source test, monotonicity, independent rebuild and narrative challenge.",No unresolved critical issue lacks an owner and control.
+15,Publish release and hashes,Every gate,WS01,"Render all artifacts, inspect pages/sheets/slides, create hashes and archive.",QA package and manifest complete.

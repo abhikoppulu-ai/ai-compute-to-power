@@ -1,0 +1,24 @@
+Domain,Metric,Value,Unit / interpretation,Stage
+Demand scale,CoreWeave Q2 2026 revenue,$2.575bn,Reported operating anchor,Stage 2
+Demand scale,Revenue backlog,$104bn,Large demand signal; not guaranteed revenue,Stage 2
+Capacity,Active power,1.5 GW,Revenue-capable capacity proxy at Q2,Stage 2
+Capacity,Contracted power,~3.7 GW,Future potential; not energized capacity,Stage 2
+Hardware life,Economic-life decision rule,Workload-specific,"Separate physical, accounting, frontier, secondary and economic life",Stage 3
+Capital case,Extend H200 then refresh — base NPV,127.08971228513958,$mm; highest primary base case,Stage 3
+Capital case,Extend strategy — probability-weighted NPV,-438.64210459583666,$mm; negative under weighted scenarios,Stage 3
+Power,ERCOT 100-MW time-to-power cost,2262.6392648918318,$mm modeled economic delay cost,Stage 3
+Power,Georgia 100-MW time-to-power cost,2801.7491343117126,$mm modeled economic delay cost,Stage 3
+Power,PJM 100-MW time-to-power cost,3711.4904388484742,$mm modeled economic delay cost,Stage 3
+FP&A,FY2026 revenue forecast,12800.0,$mm planning case; not company guidance,Stage 4
+FP&A,FY2026 capex forecast,37000.0,$mm company-defined planning case,Stage 4
+FP&A,FY2027 revenue forecast,26260.0,$mm planning case,Stage 4
+Liquidity,13-week liquidity draws,2293.5397616719374,$mm; minimum headroom is zero,Stage 4
+Liquidity,2027 ending debt,68970.35925141744,$mm modeled balance,Stage 4
+Forecast accuracy,Three-cycle revenue bias,209.096,$mm favorable,Stage 4
+Forecast accuracy,Three-cycle capex bias,3600.0,$mm understated capex,Stage 4
+Valuation,CRWV event-date close,107.73,$/share,Stage 5
+Valuation,Base DCF,108.70405228164017,$/share,Stage 5
+Valuation,Probability-weighted DCF,107.5406455157176,$/share,Stage 5
+Valuation,Terminal value / enterprise value,1.0425285904983332,Ratio; high duration dependence,Stage 5
+Portfolio,Public-equity universe,24,"Companies across compute, silicon, infrastructure and power",Stage 5
+Portfolio,Top risk-adjusted screen,"AVGO, ETN, ASML, TSM, GOOGL","Screen result, not a personalized recommendation",Stage 5

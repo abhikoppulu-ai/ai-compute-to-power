@@ -1,0 +1,329 @@
+[
+  {
+    "kind": "full",
+    "sheet": "00_ReadMe",
+    "range": "A1:H32",
+    "scale": 0.46,
+    "bytes": 57862,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/00_ReadMe.png"
+  },
+  {
+    "kind": "full",
+    "sheet": "01_Executive_Dashboard",
+    "range": "A1:L27",
+    "scale": 0.4,
+    "bytes": 33257,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/01_Executive_Dashboard.png"
+  },
+  {
+    "kind": "full",
+    "sheet": "02_Gate_Summary",
+    "range": "A1:J15",
+    "scale": 0.46,
+    "bytes": 36221,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/02_Gate_Summary.png"
+  },
+  {
+    "kind": "full",
+    "sheet": "03_Workstream_Map",
+    "range": "A1:I21",
+    "scale": 0.28,
+    "bytes": 27149,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/03_Workstream_Map.png"
+  },
+  {
+    "kind": "full",
+    "sheet": "04_Key_Outputs",
+    "range": "A1:F27",
+    "scale": 0.28,
+    "bytes": 21433,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/04_Key_Outputs.png"
+  },
+  {
+    "kind": "full",
+    "sheet": "05_Cross_Stage_Tieouts",
+    "range": "A1:J19",
+    "scale": 0.28,
+    "bytes": 14621,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/05_Cross_Stage_Tieouts.png"
+  },
+  {
+    "kind": "full",
+    "sheet": "06_Red_Team_Issues",
+    "range": "A1:K16",
+    "scale": 0.28,
+    "bytes": 26911,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/06_Red_Team_Issues.png"
+  },
+  {
+    "kind": "full",
+    "sheet": "07_Artifact_Index",
+    "range": "A1:H13",
+    "scale": 0.28,
+    "bytes": 12153,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/07_Artifact_Index.png"
+  },
+  {
+    "kind": "full",
+    "sheet": "08_Skill_Evidence",
+    "range": "A1:F21",
+    "scale": 0.28,
+    "bytes": 24882,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/08_Skill_Evidence.png"
+  },
+  {
+    "kind": "full",
+    "sheet": "09_Interview_Stories",
+    "range": "A1:G12",
+    "scale": 0.28,
+    "bytes": 32319,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/09_Interview_Stories.png"
+  },
+  {
+    "kind": "full",
+    "sheet": "10_Monitoring_Triggers",
+    "range": "A1:H18",
+    "scale": 0.28,
+    "bytes": 25510,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/10_Monitoring_Triggers.png"
+  },
+  {
+    "kind": "full",
+    "sheet": "11_Refresh_Runbook",
+    "range": "A1:G19",
+    "scale": 0.28,
+    "bytes": 22202,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/11_Refresh_Runbook.png"
+  },
+  {
+    "kind": "full",
+    "sheet": "12_Source_Coverage",
+    "range": "A1:L69",
+    "scale": 0.18,
+    "bytes": 62077,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/12_Source_Coverage.png"
+  },
+  {
+    "kind": "full",
+    "sheet": "13_QA_Checks",
+    "range": "A1:H29",
+    "scale": 0.28,
+    "bytes": 20444,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/13_QA_Checks.png"
+  },
+  {
+    "kind": "full",
+    "sheet": "14_Data_Dictionary",
+    "range": "A1:F30",
+    "scale": 0.28,
+    "bytes": 28160,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/14_Data_Dictionary.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "00_ReadMe_close",
+    "sheet": "00_ReadMe",
+    "range": "A1:H36",
+    "scale": 0.52,
+    "bytes": 67875,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/00_ReadMe_close.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "01_Dashboard_top",
+    "sheet": "01_Executive_Dashboard",
+    "range": "A1:L28",
+    "scale": 0.52,
+    "bytes": 50396,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/01_Dashboard_top.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "01_Dashboard_charts",
+    "sheet": "01_Executive_Dashboard",
+    "range": "A29:L55",
+    "scale": 0.52,
+    "bytes": 9179,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/01_Dashboard_charts.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "02_Gates_top",
+    "sheet": "02_Gate_Summary",
+    "range": "A1:J17",
+    "scale": 0.52,
+    "bytes": 41834,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/02_Gates_top.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "03_Workstreams_left",
+    "sheet": "03_Workstream_Map",
+    "range": "A1:E21",
+    "scale": 0.52,
+    "bytes": 35261,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/03_Workstreams_left.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "03_Workstreams_right",
+    "sheet": "03_Workstream_Map",
+    "range": "F1:I21",
+    "scale": 0.52,
+    "bytes": 24766,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/03_Workstreams_right.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "04_Outputs",
+    "sheet": "04_Key_Outputs",
+    "range": "A1:F28",
+    "scale": 0.52,
+    "bytes": 57897,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/04_Outputs.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "05_Tieouts",
+    "sheet": "05_Cross_Stage_Tieouts",
+    "range": "A1:J20",
+    "scale": 0.52,
+    "bytes": 48748,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/05_Tieouts.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "06_Issues_left",
+    "sheet": "06_Red_Team_Issues",
+    "range": "A1:F17",
+    "scale": 0.52,
+    "bytes": 18009,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/06_Issues_left.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "06_Issues_right",
+    "sheet": "06_Red_Team_Issues",
+    "range": "G1:K17",
+    "scale": 0.52,
+    "bytes": 48092,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/06_Issues_right.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "07_Artifacts",
+    "sheet": "07_Artifact_Index",
+    "range": "A1:H15",
+    "scale": 0.52,
+    "bytes": 48536,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/07_Artifacts.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "08_Skills",
+    "sheet": "08_Skill_Evidence",
+    "range": "A1:F23",
+    "scale": 0.52,
+    "bytes": 70823,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/08_Skills.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "09_Stories_left",
+    "sheet": "09_Interview_Stories",
+    "range": "A1:D13",
+    "scale": 0.52,
+    "bytes": 48282,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/09_Stories_left.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "09_Stories_right",
+    "sheet": "09_Interview_Stories",
+    "range": "E1:G13",
+    "scale": 0.52,
+    "bytes": 30510,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/09_Stories_right.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "10_Triggers_left",
+    "sheet": "10_Monitoring_Triggers",
+    "range": "A1:D19",
+    "scale": 0.52,
+    "bytes": 38603,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/10_Triggers_left.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "10_Triggers_right",
+    "sheet": "10_Monitoring_Triggers",
+    "range": "E1:H19",
+    "scale": 0.52,
+    "bytes": 23629,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/10_Triggers_right.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "11_Runbook",
+    "sheet": "11_Refresh_Runbook",
+    "range": "A1:G20",
+    "scale": 0.52,
+    "bytes": 65349,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/11_Runbook.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "12_Sources_1",
+    "sheet": "12_Source_Coverage",
+    "range": "A1:F36",
+    "scale": 0.52,
+    "bytes": 47976,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/12_Sources_1.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "12_Sources_2",
+    "sheet": "12_Source_Coverage",
+    "range": "G1:L36",
+    "scale": 0.52,
+    "bytes": 119143,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/12_Sources_2.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "12_Sources_3",
+    "sheet": "12_Source_Coverage",
+    "range": "A37:F69",
+    "scale": 0.52,
+    "bytes": 57186,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/12_Sources_3.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "12_Sources_4",
+    "sheet": "12_Source_Coverage",
+    "range": "G37:L69",
+    "scale": 0.52,
+    "bytes": 161743,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/12_Sources_4.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "13_QA",
+    "sheet": "13_QA_Checks",
+    "range": "A1:H30",
+    "scale": 0.52,
+    "bytes": 67251,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/13_QA.png"
+  },
+  {
+    "kind": "chunk",
+    "label": "14_Dictionary",
+    "sheet": "14_Data_Dictionary",
+    "range": "A1:F31",
+    "scale": 0.52,
+    "bytes": 84230,
+    "path": "/mnt/data/AI_Compute_to_Power_Final_Capstone_v1/qa/workbook_render/14_Dictionary.png"
+  }
+]

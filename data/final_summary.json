@@ -1,0 +1,63 @@
+{
+  "project": "AI Compute-to-Power Capital Cycle",
+  "release": "Final Capstone v1",
+  "operating_freeze": "2026-08-12 13:38 ET",
+  "market_freeze": "2026-08-12 16:00 ET",
+  "workstreams": 15,
+  "gates": 6,
+  "registered_sources": 65,
+  "public_companies": 24,
+  "scenarios": 7,
+  "stage2_to_stage5_sheets": 95,
+  "stage2_to_stage5_formulas": 25243,
+  "stage2_to_stage5_comments": 4071,
+  "primary_qa_checks": 92,
+  "final_decision": "Staged, contract-linked infrastructure; diversified bottleneck barbell; CoreWeave neutral/watch at freeze price.",
+  "critical_controls": [
+    "Reconcile lease term sheet in both engines",
+    "Maintain committed liquidity buffer above minimum cash floor"
+  ],
+  "files": {
+    "workbook": "AI_Compute_to_Power_Final_Capstone_Control_v1.xlsx",
+    "handbook": "AI_Compute_to_Power_Final_Capstone_Handbook_v1.docx",
+    "red_team": "AI_Compute_to_Power_Final_Red_Team_Report_v1.docx",
+    "presentation": "AI_Compute_to_Power_Final_Investment_Committee_v1.pptx"
+  },
+  "gate_6_status": "PASS",
+  "final_workbook": {
+    "sheets": 15,
+    "formulas": 197,
+    "comments": 142,
+    "qa_passed": 25,
+    "qa_total": 25,
+    "formula_errors": 0,
+    "cached_value_errors": 0
+  },
+  "handbook": {
+    "pages": 16,
+    "a11y_high": 0,
+    "a11y_medium": 0,
+    "a11y_low": 0
+  },
+  "red_team_report": {
+    "pages": 8,
+    "a11y_high": 0,
+    "a11y_medium": 0,
+    "a11y_low": 0
+  },
+  "presentation": {
+    "slides": 18,
+    "slides_with_sources_notes": 18,
+    "overflow_errors": 0
+  },
+  "critical_open_controls": [
+    {
+      "id": "R01",
+      "control": "Use one contract-level lease term sheet in both engines before authorization."
+    },
+    {
+      "id": "R02",
+      "control": "Maintain committed financing and at least $500mm of modeled treasury headroom above the minimum cash floor."
+    }
+  ]
+}
