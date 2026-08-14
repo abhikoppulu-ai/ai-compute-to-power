@@ -27,6 +27,24 @@ The result the project is actually built around is a disagreement it declined to
 
 > **Not investment advice.** This is an analytical capstone and career portfolio. All prices and filings are frozen at a point in time and are stale by construction. Nothing here is a personalized recommendation, and no capital was allocated on any conclusion in this repository.
 
+## The one-minute version
+
+*(For readers who don't do financial modeling — the plain-English summary. The rest of this page is the detailed write-up.)*
+
+Should you invest in the giant build-out of AI data centers? This project treats that question the way a bank would — not as hype, but as a model that has to survive its own audit before anyone acts on it.
+
+Three findings in plain terms:
+
+- **What decides whether a data center makes money isn't the price of electricity — it's how long you wait to switch the power on.** That waiting can quietly cost **billions** ($2.3B–$3.7B on a single 100-megawatt site, depending on region), because you're paying for the building and the financing while it earns nothing.
+- **CoreWeave — the stock everyone points to — is priced just about right.** Our from-scratch valuation lands within **20 cents** of where the market actually traded it. No obvious bargain, so the honest call is "watch," not "buy."
+- **The plan runs out of cash before it runs out of good ideas.** The short-term forecast hits the minimum-cash line with nothing to spare, so funding — not ambition — is the real constraint.
+
+The most honest moment in the whole project: **two of our own models disagreed about whether a lease made or lost money — by hundreds of millions of dollars.** Instead of splitting the difference to get a tidy number, we made it a hard rule: *nobody signs that lease until the two models are reconciled.* Preserving the disagreement, rather than hiding it, is the point.
+
+![What it costs to wait for power, by region](charts/time_to_power.png)
+
+*The cost of simply waiting for the power to be switched on, for one identical 100-megawatt data center, in three parts of the country. This is money lost to delay alone — before a single calculation about electricity prices. Every number here is frozen at August 12, 2026 and is deliberately out of date now: it's a snapshot of a method, not live advice.*
+
 ## 1. Decision question and contribution
 
 The question is narrow and underwriting-shaped:
