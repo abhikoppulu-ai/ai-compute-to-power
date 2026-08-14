@@ -29,8 +29,6 @@ The result the project is actually built around is a disagreement it declined to
 
 ## The one-minute version
 
-*(For readers who don't do financial modeling — the plain-English summary. The rest of this page is the detailed write-up.)*
-
 Should you invest in the giant build-out of AI data centers? This project treats that question the way a bank would — not as hype, but as a model that has to survive its own audit before anyone acts on it.
 
 Three findings in plain terms:
